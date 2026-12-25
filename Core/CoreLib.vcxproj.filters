@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\common">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\math">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\domain">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\ports">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\application">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\parsing">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\balancing">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\infrastructure">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\presentation">
+      <UniqueIdentifier>{A1E7F0B1-1111-4000-8000-000000000009}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000000}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\domain">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\parsing">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\balancing">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\infrastructure">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\application">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\presentation">
+      <UniqueIdentifier>{B2E7F0B1-2222-4000-8000-000000000006}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\domain\element.cpp">
+      <Filter>src\domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\domain\substance.cpp">
+      <Filter>src\domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\domain\thermodynamics.cpp">
+      <Filter>src\domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\parsing\equation_parser.cpp">
+      <Filter>src\parsing</Filter>
+    </ClCompile>
+    <ClCompile Include="src\parsing\formula_parser.cpp">
+      <Filter>src\parsing</Filter>
+    </ClCompile>
+    <ClCompile Include="src\balancing\nullspace_balancer.cpp">
+      <Filter>src\balancing</Filter>
+    </ClCompile>
+    <ClCompile Include="src\infrastructure\file_thermo_repository.cpp">
+      <Filter>src\infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\infrastructure\memory_thermo_repository.cpp">
+      <Filter>src\infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\application\reaction_analyzer.cpp">
+      <Filter>src\application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\presentation\html_formatter.cpp">
+      <Filter>src\presentation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\presentation\text_formatter.cpp">
+      <Filter>src\presentation</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\chem\common\expected.hpp">
+      <Filter>include\common</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\math\linear_solver.hpp">
+      <Filter>include\math</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\math\matrix.hpp">
+      <Filter>include\math</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\math\rational.hpp">
+      <Filter>include\math</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\domain\element.hpp">
+      <Filter>include\domain</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\domain\equation.hpp">
+      <Filter>include\domain</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\domain\substance.hpp">
+      <Filter>include\domain</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\domain\thermodynamic_calculator.hpp">
+      <Filter>include\domain</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\domain\thermodynamics.hpp">
+      <Filter>include\domain</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\ports\equation_balancer.hpp">
+      <Filter>include\ports</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\ports\equation_parser.hpp">
+      <Filter>include\ports</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\ports\result_formatter.hpp">
+      <Filter>include\ports</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\ports\thermo_repository.hpp">
+      <Filter>include\ports</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\application\reaction_analyzer.hpp">
+      <Filter>include\application</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\parsing\equation_parser.hpp">
+      <Filter>include\parsing</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\parsing\formula_parser.hpp">
+      <Filter>include\parsing</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\balancing\nullspace_balancer.hpp">
+      <Filter>include\balancing</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\infrastructure\file_thermo_repository.hpp">
+      <Filter>include\infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\infrastructure\memory_thermo_repository.hpp">
+      <Filter>include\infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\presentation\html_formatter.hpp">
+      <Filter>include\presentation</Filter>
+    </ClInclude>
+    <ClInclude Include="include\chem\presentation\text_formatter.hpp">
+      <Filter>include\presentation</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
